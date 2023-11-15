@@ -1,0 +1,1 @@
+The iGrafx KNIME Mining Connector is presented to you by the iGrafx Team.
