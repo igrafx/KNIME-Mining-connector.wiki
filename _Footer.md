@@ -1,1 +1,1 @@
-The iGrafx KNIME Mining Connector is presented to you by the iGrafx Team.
+The iGrafx KNIME Mining Extension is presented to you by the iGrafx Team.
